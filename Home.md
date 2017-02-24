@@ -1,0 +1,1 @@
+Implementation of standard algorithms in Java useful in competitive programming.
